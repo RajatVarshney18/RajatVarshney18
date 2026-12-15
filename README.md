@@ -4,11 +4,6 @@ I’m pursuing an M.Tech in Computer Science and Engineering as a Research Assis
 
 ### 🔬 What I’m working on
 
-I’m exploring the question "# Hi, I’m Rajat Varshney 👋
-I’m pursuing an M.Tech in Computer Science and Engineering at IIT Hyderabad. I’m interested in machine learning and compilers.
-
-### 🔬 What I’m working on
-
 I’m exploring the question - **Can we teach a model to recognize when two programs do the same thing, even if their code looks different?**
 with OCaml. I’m tracing how the compiler represents a program as it moves from source code toward execution, and studying which details are worth keeping when turning a program into a vector encoding for machine learning.
 
